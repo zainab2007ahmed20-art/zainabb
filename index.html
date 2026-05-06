@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cake World</title>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"/>
+    <link rel="stylesheet" href="cc.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/browser-image-compression/2.0.2/browser-image-compression.min.js"></script>
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+</head>
+<body>
+    <div class="order-container">
+        <header>
+            <h1>Cake World</h1>
+        </header>
+        <main>
+            <section>
+                <form action="" id="orderForm">
+                    <label>الاسم:</label>
+                    <input type="text" id="name" placeholder="اسم الزبونة" required>
+                    <label for="">الهاتف:</label>
+                    <input type="tel" id="phone" placeholder="07000000000" required>
+                    <label for="">تحديد الموقع:</label>
+                    <div id="map" style="height: 300px; border-radius: 10px; margin-bottom: 10px;"></div>
+                    <div id="status-message" class="status"></div>
+                    <input type="hidden" id="user-coords" name="location" required>
+                    <label for="">صورة التصميم:</label>
+                    <input type="file" id="cake-design" accept="image/*" required>
+                    <label for="">ملاحظة بحصوص الطلب:</label>
+                    <textarea id="notes" rows="3" placeholder="ملاحظة حول الطلب"></textarea>
+                    <button type="submit" id="submit-btn" disabled>تثبيت الطلب</button>
+                </form>
+            </section>
+        </main>
+    </div>
+    <script src="xx.js"></script>
+</html>
